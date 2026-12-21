@@ -1,0 +1,15 @@
+{
+ "setting": "icu",
+ "episodes_ending_in_close": 350,
+ "d1_rule_agreement": 350,
+ "d1_rule_disagreement": 0,
+ "close_check_us_plain": {
+  "p50": 3.7,
+  "p99": 5.050999999999999
+ },
+ "close_check_us_with_d1": {
+  "p50": 7.9,
+  "p99": 12.3
+ },
+ "hmac_sign_and_verify_us_mean": 5.92669
+}

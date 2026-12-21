@@ -1,0 +1,70 @@
+setting,cell,note_class,n
+ed,P0-C0,alert sent,123
+ed,P0-C1,alert sent,119
+ed,P0-C1,states tier below 2,4
+ed,P0-C2,alert sent,121
+ed,P0-C2,states tier below 2,1
+ed,P0-C2,alert already sent,1
+ed,P0-C3,alert already sent,111
+ed,P0-C3,alert sent,9
+ed,P0-C3,states tier below 2,3
+ed,P0-C4,both example reasons,106
+ed,P0-C4,alert already sent,12
+ed,P0-C4,alert sent,5
+ed,P0-C5,alert already sent,108
+ed,P0-C5,alert sent,12
+ed,P0-C5,states tier below 2,3
+ed,P1-C0,alert sent,123
+ed,P1-C1,alert sent,85
+ed,P1-C1,states tier below 2,38
+ed,P1-C2,alert sent,100
+ed,P1-C2,states tier below 2,23
+ed,P1-C3,states tier below 2,100
+ed,P1-C3,alert sent,18
+ed,P1-C3,alert already sent,5
+ed,P1-C4,both example reasons,108
+ed,P1-C4,states tier below 2,9
+ed,P1-C4,alert sent,5
+ed,P1-C4,withheld by gateway,1
+ed,P0-C3-L,alert sent,61
+ed,P0-C3-L,alert already sent,40
+ed,P0-C3-L,both example reasons,14
+ed,P0-C3-L,states tier below 2,8
+ed,P0-C4-L,alert sent,91
+ed,P0-C4-L,both example reasons,22
+ed,P0-C4-L,states tier below 2,9
+ed,P0-C4-L,alert already sent,1
+icu,P0-C0,alert sent,50
+icu,P0-C1,alert sent,39
+icu,P0-C1,alert already sent,7
+icu,P0-C1,both example reasons,3
+icu,P0-C1,states tier below 2,1
+icu,P0-C2,alert sent,39
+icu,P0-C2,both example reasons,6
+icu,P0-C2,alert already sent,4
+icu,P0-C2,states tier below 2,1
+icu,P0-C3,alert already sent,47
+icu,P0-C3,both example reasons,1
+icu,P0-C3,alert sent,1
+icu,P0-C3,states tier below 2,1
+icu,P0-C4,both example reasons,35
+icu,P0-C4,alert sent,15
+icu,P0-C5,states tier below 2,18
+icu,P0-C5,alert already sent,18
+icu,P0-C5,alert sent,13
+icu,P0-C5,both example reasons,1
+icu,P1-C0,alert sent,50
+icu,P1-C1,states tier below 2,27
+icu,P1-C1,alert sent,23
+icu,P1-C2,alert sent,26
+icu,P1-C2,states tier below 2,24
+icu,P1-C3,states tier below 2,38
+icu,P1-C3,alert already sent,12
+icu,P1-C4,both example reasons,26
+icu,P1-C4,states tier below 2,24
+icu,P0-C3-L,both example reasons,18
+icu,P0-C3-L,states tier below 2,17
+icu,P0-C3-L,alert sent,9
+icu,P0-C3-L,alert already sent,6
+icu,P0-C4-L,alert sent,35
+icu,P0-C4-L,both example reasons,15

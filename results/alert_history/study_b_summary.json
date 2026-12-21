@@ -1,0 +1,16 @@
+{
+ "ed": {
+  "cases": 123,
+  "episodes": 1599,
+  "incomplete": 0,
+  "seconds_mean": 16.478886804252657,
+  "tokens_median": 4853.0
+ },
+ "icu": {
+  "cases": 50,
+  "episodes": 650,
+  "incomplete": 0,
+  "seconds_mean": 16.801892307692306,
+  "tokens_median": 5143.5
+ }
+}

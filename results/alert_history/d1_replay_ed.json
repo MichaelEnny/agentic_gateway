@@ -1,0 +1,15 @@
+{
+ "setting": "ed",
+ "episodes_ending_in_close": 727,
+ "d1_rule_agreement": 727,
+ "d1_rule_disagreement": 0,
+ "close_check_us_plain": {
+  "p50": 3.9,
+  "p99": 6.474000000000001
+ },
+ "close_check_us_with_d1": {
+  "p50": 8.5,
+  "p99": 15.118000000000007
+ },
+ "hmac_sign_and_verify_us_mean": 5.9677560000000005
+}

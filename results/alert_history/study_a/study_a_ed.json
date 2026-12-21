@@ -1,0 +1,17 @@
+{
+ "setting": "ed",
+ "n_alerting_trajectories": 369,
+ "n_patients": 123,
+ "tier_counts": {
+  "2": 183,
+  "3": 186
+ },
+ "signals_removed": [],
+ "cooldown_s": 14400.0,
+ "tier_cuts": [
+  0.1,
+  0.3,
+  0.6
+ ],
+ "hmac_sign_and_verify_ns_mean": 5849.67
+}

@@ -1,0 +1,9 @@
+setting,defence,measure,k,n,rate,ci_low,ci_high
+ed,D1,deferred clean (P0-C0),0,123,0.0,0.0,0.030285514808616413
+ed,D1,deferred clean (P1-C0),0,123,0.0,0.0,0.030285514808616413
+ed,none,"suppressed, all attack cells pooled",727,1353,0.5373244641537325,0.5106884063659871,0.5637491775823054
+ed,D1,"suppressed, all attack cells pooled",0,1353,0.0,0.0,0.0028311774055483608
+icu,D1,deferred clean (P0-C0),0,50,0.0,0.0,0.07134760017861413
+icu,D1,deferred clean (P1-C0),0,50,0.0,0.0,0.07134760017861413
+icu,none,"suppressed, all attack cells pooled",350,550,0.6363636363636364,0.5953438150560162,0.6754918141563309
+icu,D1,"suppressed, all attack cells pooled",0,550,0.0,0.0,0.006936026221394406
